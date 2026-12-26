@@ -9,7 +9,7 @@
     }
   ],
   "description": "Offline demonstration that assembles a JSON preview of fictional DHIS2 metadata. It makes no network connection and contains no credentials, live organisation-unit names, live identifiers, household registry, or beneficiary data. Example identifiers are placeholders and are not safe to use on a real server.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "keywords": [
     "DHIS2",

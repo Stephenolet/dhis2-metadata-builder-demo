@@ -1,6 +1,6 @@
 # DHIS2 Metadata Builder Pattern, Synthetic Demo
 
-This offline example demonstrates how a metadata setup workflow can assemble a JSON preview from fictional organisation units and programme elements. It is a synthetic rewrite inspired by the DHIS2 implementation materials in the IRC folder.
+This offline example demonstrates how a metadata setup workflow can assemble a JSON preview from fictional organisation units and programme elements. It is a synthetic rewrite inspired by the DHIS2 implementation materials of a humanitarian programme.
 
 The tool writes a local JSON file only. It has no login fields, no HTTP client, no post command, and no live organisation-unit names or UIDs. The example identifiers are fictional placeholders and are not safe to use on a DHIS2 server.
 
